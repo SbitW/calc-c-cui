@@ -44,7 +44,7 @@ int main(int argc, char *argv[]){
 		printf("想定されていない計算記号です。\n+ 足し算 - 引き算 x 掛け算 / 割り算 ^ べき乗\n");
 		return 1;
 	}
-	printf("%lf\n",ans);
+	printf("%g\n",ans);
 	return 0;
 }
 int add(double n1, double n2, double *res){
