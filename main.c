@@ -9,7 +9,6 @@ int power(double n1, double n2, double *res);
 int main(int argc, char *argv[]){
 	char *stopstring;
 	double ans;
-	FILE *log;
 	if(argc != 4){
 		printf("引数が足りない、または多すぎます\n数値と計算記号の間には半角スペースを入れてください\n");
 		return 1;
@@ -46,9 +45,6 @@ int main(int argc, char *argv[]){
 		return 1;
 	}
 	printf("%lf\n",ans);
-	log = fopen("calc3.log", "a");
-	fprintf(log, "%lf %c %lf = %lf\n", num1, argv[2][0], num2, ans);
-	fclose(log);
 	return 0;
 }
 int add(double n1, double n2, double *res){
